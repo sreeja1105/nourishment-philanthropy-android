@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities.SearchActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <!--<TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:padding="20dp"
+        android:text="Be calm you will find help here."
+        android:textColor="#F43232"
+        android:textSize="24sp"/>
+        -->
+
+        <ImageView
+            android:layout_width="370dp"
+            android:layout_height="250dp"
+            android:src="@drawable/foodlogo" />
+
+        <TextView
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_marginTop="10dp"
+         android:paddingStart="20dp"
+         android:paddingEnd="20dp"
+         android:text="Choose city"
+            android:layout_marginStart="5dp"
+         android:textColor="#91CA55"
+         android:textSize="24sp"/>
+    <EditText
+        android:id="@+id/et_city"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="20dp"
+        android:hint="Eg: bangalore"
+        android:textColor="#91CA55"
+        android:textSize="24sp"/>
+<!--
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="Email"
+            android:textColor="#F43232"
+            android:textSize="24sp"/>
+    <EditText
+            android:id="@+id/et_blood_group"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="20dp"
+            android:hint="Eg:@gmail.com"
+            android:textColor="#F43232"
+            android:textSize="24sp"/>
+            -->
+    <Button
+        android:id="@+id/submit_button"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        android:background="@drawable/button_bg"
+        android:text="Find Details"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"/>
+
+    </LinearLayout>
+
+</ScrollView>
